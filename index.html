@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Vrushabh Chachadi — Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJ+Y2zYk1Q6Vv0sM/5Q5j4b6j4aF3y0X2Qmjk=" crossorigin="anonymous"></script>
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">Vrushabh Chachadi</h1>
+      <nav class="main-nav">
+        <ul class="nav-list name-links">
+          <li><a href="index.html" title="Home">🏠 Home</a></li>
+          <li><a href="resume.html" title="Resume">📄 Resume</a></li>
+          <li><a href="biodata.html" title="Biodata">🧾 Biodata</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Student • Aspiring Developer</h2>
+      <p>Hi — I'm Vrushabh Chachadi, a 21-year-old student from Gadag, Karnataka.</p>
+      <p class="cta">
+        <a class="btn" href="resume.html">📄 View Resume</a>
+        <a class="btn ghost" href="#contact">✉️ Contact</a>
+      </p>
+    </section>
+
+    <section id="features" class="grid">
+      <article class="card">
+        <h3>Education</h3>
+        <p>REC Hulkoti — Undergraduate student</p>
+      </article>
+      <article class="card">
+        <h3>Location</h3>
+        <p>Gadag, Karnataka, India</p>
+      </article>
+      <article class="card">
+        <h3>Contact</h3>
+        <p>Phone: <a href="tel:+918618979598">+91 8618979598</a></p>
+        <p>Email: <a href="mailto:vrushabhchachadi@gmail.com">vrushabhchachadi@gmail.com</a></p>
+      </article>
+    </section>
+
+    <section id="contact" class="contact">
+      <h3>Quick Contact</h3>
+      <form id="contactForm">
+        <label for="name">Your name</label>
+        <input id="name" name="name" required>
+
+        <label for="msg">Message</label>
+        <textarea id="msg" name="message" rows="4" required></textarea>
+
+        <button type="submit" class="btn">Send (demo)</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Vrushabh Chachadi — REC Hulkoti</p>
+    </div>
+  </footer>
+</body>
+</html>

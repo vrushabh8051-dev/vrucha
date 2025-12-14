@@ -1,0 +1,88 @@
+/* Basic reset */
+. * {box-sizing: border-box; margin:0; padding:0}
+.container{max-width:1000px; margin:0 auto; padding:24px}
+.site-header{background:transparent; padding:14px 0; margin-bottom:20px}
+body{font-family: 'Poppins', Inter, system-ui, Arial, sans-serif; color:#122; line-height:1.6; background:linear-gradient(135deg,#e8f0ff 0%, #eefbf4 50%, #fff9f0 100%)}
+.site-header.small{padding:8px 0}
+.site-title{margin:0; font-size:1.6rem; color:#042b4a}
+.main-nav{float:right}
+.nav-list{list-style:none; display:flex; gap:14px; align-items:center}
+.nav-list a{color:#042b4a; text-decoration:none; font-weight:700; opacity:0.95; display:inline-flex; align-items:center; gap:8px}
+.nav-list a:hover{color:#034ea2}
+.nav-toggle{display:none}
+.hero{background:linear-gradient(180deg,#ffffff,#fbfdff); padding:28px; border-radius:12px; box-shadow:0 8px 30px rgba(6,30,63,0.06); margin-bottom:20px}
+.hero h2{font-size:1.25rem; margin-bottom:6px}
+.grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px}
+.card{background:#fff; padding:16px; border-radius:8px; box-shadow:0 1px 6px rgba(0,0,0,0.04)}
+.contact{background:#fff; padding:16px; border-radius:8px; margin-top:20px}
+.btn{display:inline-block; background:#0366d6; color:#fff; padding:8px 12px; border-radius:6px; text-decoration:none; border:none; cursor:pointer}
+.btn.ghost{background:transparent; color:#0366d6; border:1px solid #0366d6}
+.btn.small{padding:6px 8px; font-size:0.9rem}
+.content p > .btn, .profile-card p > .btn, .cta .btn { margin-right:12px }
+
+/* Ensure action button groups have consistent spacing */
+.content p, .profile-card p { display:flex; gap:18px; align-items:center; flex-wrap:wrap }
+.cta { display:flex; gap:18px; align-items:center }
+.muted{color:#666}
+.profile-card{background:linear-gradient(180deg,#ffffff,#fbfdff); padding:22px; border-radius:12px; text-align:center; box-shadow:0 8px 24px rgba(6,30,63,0.04)}
+.profile-card .avatar{width:104px; height:104px; display:inline-flex; align-items:center; justify-content:center; border-radius:50%; background:linear-gradient(135deg,#034ea2,#0bb39a); color:#fff; font-size:2.6rem; margin-bottom:10px; box-shadow:0 6px 18px rgba(3,14,40,0.12)}
+.resume{display:grid; grid-template-columns:300px 1fr; gap:22px; align-items:start; margin:0 auto; max-width:980px; justify-content:center}
+.content{background:linear-gradient(180deg,#ffffff,#fbfdff); padding:20px; border-radius:12px}
+.content, .card, .profile-card, .hero{background-color: rgba(255,255,255,0.9)}
+
+/* Block accents and stronger headings */
+h1, h2, h3 { font-weight:800; color:#042b4a }
+h1.site-title{letter-spacing:0.4px}
+.card{border-left:6px solid rgba(3,78,162,0.12)}
+.profile-card{border-left:6px solid rgba(11,179,154,0.12)}
+.biodata th{font-weight:700; color:#0b3b56; background:rgba(3,78,162,0.04)}
+.biodata td{color:#123}
+.btn{font-weight:700}
+
+/* Make table and blocks stand out on soft gradient */
+.biodata{background:transparent}
+
+/* Slightly larger spacing for readability */
+body{letter-spacing:0.2px}
+
+/* Ensure emojis look crisp and aligned */
+.nav-list a{font-size:1rem}
+
+.biodata-hero{display:flex; gap:18px; align-items:center; background:linear-gradient(180deg,#ffffff,#f3fbff); padding:18px; border-radius:12px; margin-bottom:18px; box-shadow:0 8px 24px rgba(3,6,20,0.04)}
+.biodata-hero .avatar.large{width:120px; height:120px; font-size:3rem; display:flex; align-items:center; justify-content:center; border-radius:50%; background:linear-gradient(135deg,#034ea2,#0bb39a); color:#fff; box-shadow:0 8px 20px rgba(3,14,40,0.12)}
+.biodata-hero .hero-info h2{margin:0 0 6px 0}
+.biodata-hero .meta{display:flex; gap:12px; flex-wrap:wrap; margin-top:8px}
+.biodata-hero .meta-item a{color:#034ea2}
+.info-grid{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+.card{background:linear-gradient(180deg,#ffffff,#fbfdff); padding:18px; border-radius:12px; box-shadow:0 8px 24px rgba(10,20,40,0.04)}
+.tags{display:flex; gap:8px; flex-wrap:wrap; margin-top:8px}
+.tag{background:linear-gradient(90deg,#eef6ff,#f0fff5); padding:6px 10px; border-radius:999px; font-weight:600; color:#034ea2}
+.skills{display:flex; gap:10px; list-style:none; padding-left:0}
+.skills li{background:#eef6ff; padding:6px 10px; border-radius:6px}
+.biodata{width:100%; border-collapse:collapse; margin-top:10px}
+.biodata th{width:160px; text-align:left; padding:8px; background:#f1f5f9}
+.biodata td{padding:8px}
+.site-footer{margin-top:28px; text-align:center; color:#666}
+@media (max-width:820px){
+  .resume{grid-template-columns:1fr;}
+  .main-nav{float:none}
+  .nav-list{display:none; flex-direction:column; background:#fff; position:absolute; right:20px; top:56px; padding:10px; box-shadow:0 6px 18px rgba(0,0,0,0.08); border-radius:8px}
+  .nav-toggle{display:inline-block}
+  .info-grid{grid-template-columns:1fr}
+  /* keep the name-only links visible on small screens */
+  .nav-list.name-links{display:flex !important; position:static; background:transparent; box-shadow:none; padding:0; gap:8px}
+}
+
+/* Ensure resume grid centers on the page */
+.container.resume{display:grid; grid-template-columns:300px 1fr; gap:22px; align-items:start; margin:0 auto; max-width:980px; justify-content:center; width:100%}
+.container.resume .profile-card{justify-self:center}
+form label{display:block; margin-top:10px; font-weight:600}
+input,textarea{width:100%; padding:8px; border:1px solid #d7dbe0; border-radius:6px; margin-top:6px}
+footer a{color:inherit}
+/* Print styles */
+@media print{
+  body{background:white}
+  .nav-toggle, .main-nav, footer, .hero, .contact{display:none}
+  .container{max-width:100%; padding:0}
+  .resume{grid-template-columns:1fr}
+}

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Vrushab — Biodata</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJ+Y2zYk1Q6Vv0sM/5Q5j4b6j4aF3y0X2Qmjk=" crossorigin="anonymous"></script>
+  <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header small">
+    <div class="container">
+      <h1 class="site-title">Vrushabh Chachadi — Biodata</h1>
+      <nav class="main-nav">
+        <ul class="nav-list name-links">
+          <li><a href="index.html" title="Home">🏠 Home</a></li>
+          <li><a href="resume.html" title="Resume">📄 Resume</a></li>
+          <li><a href="biodata.html" title="Biodata">🧾 Biodata</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="biodataMain">
+    <section class="biodata-hero">
+      <div class="avatar large">V</div>
+      <div class="hero-info">
+        <h2>Vrushab</h2>
+        <p class="muted">Age 21 • Student at REC Hulkoti • Gadag, Karnataka</p>
+        <div class="meta">
+          <span class="meta-item">📞 <a href="tel:+918618979598">+91 8618979598</a></span>
+          <span class="meta-item">✉️ <a href="mailto:vrushabhchachadi@gmail.com">vrushabhchachadi@gmail.com</a></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="content info-grid">
+      <div class="card">
+        <h3>Biodata — Vrushabh Chachadi</h3>
+        <table class="biodata">
+          <tbody>
+            <tr><th>Name</th><td>Vrushabh Chachadi</td></tr>
+            <tr><th>Age</th><td>21</td></tr>
+            <tr><th>College</th><td>REC Hulkoti</td></tr>
+            <tr><th>State</th><td>Karnataka</td></tr>
+            <tr><th>City</th><td>Gadag</td></tr>
+            <tr><th>Phone</th><td><a href="tel:+918618979598">+91 8618979598</a></td></tr>
+            <tr><th>Email</th><td><a href="mailto:vrushabhchachadi@gmail.com">vrushabhchachadi@gmail.com</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h3>Objective</h3>
+        <p>To secure internships and project opportunities that help grow practical skills in web development and problem solving.</p>
+
+        <h3>Education</h3>
+        <ul>
+          <li>REC Hulkoti — Undergraduate (ongoing)</li>
+        </ul>
+
+        <h3>Skills</h3>
+        <div class="tags">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">jQuery</span>
+          <span class="tag">Git</span>
+        </div>
+
+        <p style="margin-top:12px">
+          <button id="copyContactBiodata" class="btn small">📋 Copy Contact</button>
+          <button id="downloadBiodata" data-target="biodataMain" class="btn small ghost">⬇️ Download PDF</button>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Vrushabh Chachadi</p>
+    </div>
+  </footer>
+
+  <script>
+    // small page-specific JS without modifying script.js
+    $(function(){
+      $('#copyEmail2').on('click', function(){
+        var email = 'vrushabhchachadi@gmail.com';
+        navigator.clipboard?.writeText(email).then(function(){
+          alert('Email copied to clipboard');
+        }, function(){
+          prompt('Copy this email:', email);
+        });
+      });
+      $('#printBiodata').on('click', function(){ window.print(); });
+    });
+  </script>
+</body>
+</html>

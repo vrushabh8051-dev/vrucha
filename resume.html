@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Vrushabh Chachadi — Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJ+Y2zYk1Q6Vv0sM/5Q5j4b6j4aF3y0X2Qmjk=" crossorigin="anonymous"></script>
+  <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header small">
+    <div class="container">
+      <h1 class="site-title">Vrushabh Chachadi</h1>
+      <nav class="main-nav">
+        <ul class="nav-list name-links">
+          <li><a href="index.html" title="Home">🏠 Home</a></li>
+          <li><a href="resume.html" title="Resume">📄 Resume</a></li>
+          <li><a href="biodata.html" title="Biodata">🧾 Biodata</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container resume" id="resumeMain">
+    <aside class="profile-card">
+      <div class="avatar">V</div>
+      <h2>Vrushabh Chachadi</h2>
+      <p class="muted">Age 21 • Student</p>
+
+      <address>
+        <p>🎓 REC Hulkoti</p>
+        <p>📍 Gadag, Karnataka</p>
+        <p>📞 <a href="tel:+918618979598">+91 8618979598</a></p>
+        <p>✉️ <a href="mailto:vrushabhchachadi@gmail.com">vrushabhchachadi@gmail.com</a></p>
+      </address>
+
+        <p>
+          <button id="copyContactResume" class="btn small">📋 Copy Contact</button>
+          <button id="downloadResume" data-target="resumeMain" class="btn small ghost">⬇️ Download PDF</button>
+        </p>
+    </aside>
+
+    <section class="content">
+      <h3>Summary</h3>
+      <p>Motivated undergraduate student at REC Hulkoti with interest in web development and problem solving. Seeking internships and projects to grow practical skills.</p>
+
+      <h3>Education</h3>
+      <ul>
+        <li>REC Hulkoti — Undergraduate (ongoing)</li>
+      </ul>
+
+      <h3>Skills</h3>
+      <ul class="skills">
+        <li>HTML5 &amp; CSS3</li>
+        <li>JavaScript &amp; jQuery</li>
+        <li>Basic Git</li>
+      </ul>
+
+      <h3>Biodata</h3>
+      <table class="biodata">
+        <tbody>
+          <tr><th>Name</th><td>Vrushabh Chachadi</td></tr>
+          <tr><th>Age</th><td>21</td></tr>
+          <tr><th>College</th><td>REC Hulkoti</td></tr>
+          <tr><th>State</th><td>Karnataka</td></tr>
+          <tr><th>City</th><td>Gadag</td></tr>
+          <tr><th>Phone</th><td><a href="tel:+918618979598">+91 8618979598</a></td></tr>
+          <tr><th>Email</th><td><a href="mailto:vrushabhchachadi@gmail.com">vrushabhchachadi@gmail.com</a></td></tr>
+        </tbody>
+      </table>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Resume generated — contact for updates or PDF version.</p>
+    </div>
+  </footer>
+</body>
+</html>
